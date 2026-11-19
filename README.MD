@@ -34,6 +34,8 @@ I turn messy problems into **AI-native products** that people and their agents c
 - 🤖 [NoteBot](https://butexnotebot.com) - Study platform for BUTEX students: [Messenger bot](https://github.com/TriptoAfsin/notebot-engine-v2), [web app](https://github.com/TriptoAfsin/notebot-web-v2), Android app, [CMS](https://github.com/TriptoAfsin/notebot-cms-v2) and [Go analytics](https://github.com/TriptoAfsin/notebot-anlaytics-go)
 - 💬 [NoteBot Engine](https://github.com/TriptoAfsin/notebot-engine-v1) - The original Messenger chatbot that has served BUTEX students study materials 24/7 since 2018
 - 🔌 [NoteBot MCP](https://github.com/TriptoAfsin/notebot-mcp) - MCP server that lets Claude & Gemini read official BUTEX notices, with a free API-key dashboard at [ai.butexnotebot.com](https://ai.butexnotebot.com)
+- 📰 [Turbo Reader](https://github.com/t21dev/turbo-reader) - Fast, tiny RSS reader: 5-6 MB installer, ~41 MB RAM, Rust core & Tauri
+- 🚦 [Porter](https://github.com/t21dev/porter-app) - Desktop port monitor: see what's on every port and kill the process holding it
 - 🧬 [Shapeshifting Software](https://github.com/TriptoAfsin/shape-shifter) - Software that reshapes its interface & workflows from natural-language intent, without giving up its core logic or guardrails
 - 📝 [MD Viewer](https://github.com/TriptoAfsin/md-viewer-pwa) - Offline-ready PWA for rendering Markdown with Shiki highlighting & Mermaid diagrams
 - 🔒 [Bin-21](https://github.com/t21dev/bin-21) - Privacy-first encrypted pastebin with burn-after-reading & client-side AES-256-GCM
