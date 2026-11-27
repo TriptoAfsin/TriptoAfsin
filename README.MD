@@ -22,12 +22,23 @@ I turn messy problems into **AI-native products** that people and their agents c
 </p>
 
 
-<h2 align="left">Shipping 🚀</h2>
+<h2 align="left">Shipped ✅</h2>
 
 | App | What it does | Platforms | Latest |
 |:--|:--|:--|:--|
 | 📖&nbsp;**[Kitab](https://github.com/t21dev/kitab)** | Reader for PDF, books & Markdown, drawn on the GPU with GPUI. No browser engine inside | Windows<br>macOS<br>Linux | <a href="https://github.com/t21dev/kitab/releases/latest"><img src="https://img.shields.io/github/v/release/t21dev/kitab?style=flat-square&label=release" alt="release" /></a> <img src="https://img.shields.io/github/stars/t21dev/kitab?style=flat-square" alt="stars" /> |
 | 🧹&nbsp;**[Dev&nbsp;Cleaner](https://github.com/TriptoAfsin/dev-cleaner)** | Reclaim disk & memory from dev caches, build folders, AI models, processes and ports | Windows<br>macOS<br>Linux | <a href="https://github.com/TriptoAfsin/dev-cleaner/releases/latest"><img src="https://img.shields.io/github/v/release/TriptoAfsin/dev-cleaner?style=flat-square&label=release" alt="release" /></a> <img src="https://img.shields.io/github/stars/TriptoAfsin/dev-cleaner?style=flat-square" alt="stars" /> |
+| 🚦&nbsp;**[Porter](https://github.com/t21dev/porter-app)** | Desktop port monitor: see what's on every port and kill the process holding it | Windows<br>macOS<br>Linux | <a href="https://github.com/t21dev/porter-app/releases/latest"><img src="https://img.shields.io/github/v/release/t21dev/porter-app?style=flat-square&label=release" alt="release" /></a> <img src="https://img.shields.io/github/stars/t21dev/porter-app?style=flat-square" alt="stars" /> |
+
+<h2 align="left">Shipping 🚀</h2>
+
+| App | What it does | Platforms | Latest |
+|:--|:--|:--|:--|
+| ⌨️&nbsp;**[rKey](https://github.com/TriptoAfsin/rKey)** | Global hotkeys for Windows: a modern WinHotKey replacement in Rust & GPUI, lighter than the original | Windows | <img src="https://img.shields.io/badge/status-in%20development-lightgrey?style=flat-square" alt="in development" /> <img src="https://img.shields.io/github/stars/TriptoAfsin/rKey?style=flat-square" alt="stars" /> |
+| 🖨️&nbsp;**[Printty](https://github.com/TriptoAfsin/printty)** | Make your printer wireless: phones print from a web page, nothing prints until you approve it, and Telegram pings you. One small Go binary | Windows<br>macOS<br>Linux | <a href="https://github.com/TriptoAfsin/printty/releases/latest"><img src="https://img.shields.io/github/v/release/TriptoAfsin/printty?style=flat-square&label=release" alt="release" /></a> <img src="https://img.shields.io/github/stars/TriptoAfsin/printty?style=flat-square" alt="stars" /> |
+| 🔩&nbsp;**[Plugged](https://github.com/TriptoAfsin/plugged)** | Small, fast hardware inspector: what's plugged in and how fast it really runs. Rust & GPUI | Windows | <a href="https://github.com/TriptoAfsin/plugged/releases/latest"><img src="https://img.shields.io/github/v/release/TriptoAfsin/plugged?style=flat-square&label=release" alt="release" /></a> <img src="https://img.shields.io/github/stars/TriptoAfsin/plugged?style=flat-square" alt="stars" /> |
+| 🌱&nbsp;**[tTorrent](https://github.com/t21dev/tTorrent)** | Torrent client that stays light with hundreds of torrents, with disk space, webhooks, unpacking, backups and AI agents built in | Windows | <a href="https://github.com/t21dev/tTorrent/releases/latest"><img src="https://img.shields.io/github/v/release/t21dev/tTorrent?style=flat-square&label=release" alt="release" /></a> <img src="https://img.shields.io/github/stars/t21dev/tTorrent?style=flat-square" alt="stars" /> |
+| 🎬&nbsp;**[VLZ](https://github.com/TriptoAfsin/vlz)** | A modern, polished fork of VLC media player. All credit to VideoLAN | Windows | <a href="https://github.com/TriptoAfsin/vlz/releases/latest"><img src="https://img.shields.io/github/v/release/TriptoAfsin/vlz?style=flat-square&label=release" alt="release" /></a> <img src="https://img.shields.io/github/stars/TriptoAfsin/vlz?style=flat-square" alt="stars" /> |
 
 <h2 align="left">Notable Projects</h2>
 
@@ -35,7 +46,6 @@ I turn messy problems into **AI-native products** that people and their agents c
 - 💬 [NoteBot Engine](https://github.com/TriptoAfsin/notebot-engine-v1) - The original Messenger chatbot that has served BUTEX students study materials 24/7 since 2018
 - 🔌 [NoteBot MCP](https://github.com/TriptoAfsin/notebot-mcp) - MCP server that lets Claude & Gemini read official BUTEX notices, with a free API-key dashboard at [ai.butexnotebot.com](https://ai.butexnotebot.com)
 - 📰 [Turbo Reader](https://github.com/t21dev/turbo-reader) - Fast, tiny RSS reader: 5-6 MB installer, ~41 MB RAM, Rust core & Tauri
-- 🚦 [Porter](https://github.com/t21dev/porter-app) - Desktop port monitor: see what's on every port and kill the process holding it
 - 🧬 [Shapeshifting Software](https://github.com/TriptoAfsin/shape-shifter) - Software that reshapes its interface & workflows from natural-language intent, without giving up its core logic or guardrails
 - 📝 [MD Viewer](https://github.com/TriptoAfsin/md-viewer-pwa) - Offline-ready PWA for rendering Markdown with Shiki highlighting & Mermaid diagrams
 - 🔒 [Bin-21](https://github.com/t21dev/bin-21) - Privacy-first encrypted pastebin with burn-after-reading & client-side AES-256-GCM
